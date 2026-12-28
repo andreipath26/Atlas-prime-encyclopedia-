@@ -400,6 +400,94 @@ The design progression should be:
 
 This is more appropriate for toddlers and preschoolers than beginning with quizzes, statistics, or formal systems diagrams.
 
+## Supremacy 1914 as a Map-Systems Reference
+
+Supremacy 1914 is a useful reference for the underlying map and systems design, even though its World War I setting, warfare, complexity, and competitive multiplayer are unsuitable for toddlers.
+
+Its strength is not the military theme. Its strength is the way the map functions as the game:
+
+- Territories are meaningful.
+- Each region produces or needs resources.
+- Routes and distances matter.
+- Player actions change ownership, morale, production, access, and safety.
+- The map communicates the state of the world.
+- The player continually decides where to act next.
+- The whole world remains visible while the player zooms into specific locations.
+
+Supremacy uses provinces as the central unit for expansion, production, construction, and conflict. Its wider system combines resources, logistics, diplomacy, alliances, and long-term consequences across a persistent map.
+
+### Supremacy Concepts Translated for Children
+
+| Supremacy 1914 concept | Child-friendly equivalent |
+| --- | --- |
+| Provinces | Friendly regions, villages, forests, islands, and habitats |
+| Armies | Helpers, animals, vehicles, and community characters |
+| Resource production | Water, food, seeds, building materials, and energy |
+| Morale | Happiness, safety, and community wellbeing |
+| Roads and distances | Paths, bridges, rivers, and travel routes |
+| Diplomacy | Helping, sharing, and cooperative decisions |
+| Construction | Planting, repairing, building, and caring |
+| War scenarios | Weather, animal needs, broken bridges, drought, and pollution |
+| Strategic map | A living illustrated world map |
+| Long-term campaign | Short toddler missions that gradually build a world |
+
+### What We Must Not Copy
+
+The following elements should not appear in the toddler version:
+
+- Warfare and conquest
+- Complex menus
+- Text-heavy diplomacy
+- Timers and weeks-long matches
+- Competitive multiplayer
+- Resource spreadsheets
+- Dense icons and statistics
+- Aggressive free-to-play or premium-currency mechanics
+
+### The Map as the Game
+
+The correct direction is not a static valley with four buttons. It should be a simplified, beautiful, animated strategy map in which:
+
+1. The child sees an entire region.
+2. Each location has a visible need or opportunity.
+3. The child taps a place and meets a character.
+4. The child chooses an action or drags a resource or character there.
+5. Roads, rivers, buildings, animals, and people visibly respond.
+6. The region gradually becomes healthier and more complete.
+7. New regions unlock because of what the child changed.
+
+Supremacy's map is a strategic control surface. Our map needs to become a playful story-world and control surface at the same time.
+
+### Required Vertical Slice
+
+The first proper vertical slice should be designed around:
+
+- A hand-painted regional map
+- Eight to twelve distinct locations
+- Animated characters at those locations
+- Zooming and panning
+- Large, intuitive tappable landmarks
+- Visible roads and rivers
+- Resources represented by physical objects, not numbers
+- A child-friendly mission ribbon
+- Immediate character reactions
+- Weather and environment changes
+- A simple “what should we help next?” system
+
+### Design Verdict
+
+The existing MapMakers screen is only an internal interaction prototype. It should not be treated as the game's visual or product direction. The current screen's state-change logic can be retained, but its visible screen should be replaced entirely.
+
+The replacement should preserve only the useful foundation:
+
+- A world state that changes after player actions
+- Locations with distinct needs
+- Relationships between places
+- Missions that produce visible consequences
+- A map that becomes more alive as the child helps it
+
+Everything visible to the child must be redesigned: art direction, layout, characters, map presentation, interactions, animations, sound, missions, age adaptation, and navigation.
+
 ## Research References
 
 - [Teaching Systems Thinking Through Game Design Curricula - Hexacago Health Academy](https://www.museumofplay.org/app/uploads/2025/07/AJP-17-2-Article-4-Game-Design-Curricula.pdf)
