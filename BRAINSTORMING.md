@@ -190,3 +190,224 @@ The paper gives us the educational philosophy. The interactive map gives us the 
 Children should be able to see relationships, movement, distance, resources, and consequences unfolding in front of them.
 
 The goal is to create games where children do not merely answer questions about the world. They explore it, make decisions inside it, collaborate with others, and learn how connected systems behave.
+
+
+## Related Research and Comparable Work
+
+Further research found several projects and studies related to the core approach in the paper: learning through play and game-making, systems thinking, collaborative problem-solving, storytelling, and visible cause-and-effect.
+
+The important finding is that very few projects combine all of these ideas, especially for toddlers. Most comparable work targets children aged 5–6 or older.
+
+### Game Design with Preschool Children
+
+A study involving 5–6-year-olds found that structured game-design activities improved both children’s game-design skills and their ability to pose problems. The children were not simply playing games; they were learning to invent situations, rules, and challenges.
+
+This supports a future “create your own mission” mode, but it must be heavily scaffolded. A five-year-old should not receive a blank game editor. They should assemble a mission from visual pieces:
+
+- Choose a character.
+- Choose a place.
+- Choose a problem.
+- Choose an object.
+- Choose what happens next.
+
+### Systems Thinking in Early Childhood
+
+Harvard’s Agency by Design early-childhood work found that 5–6-year-olds could investigate a complex public transport system when it was made visible and connected to familiar people and experiences. Children considered the different parts of the system and how changes could affect different people.
+
+This is directly relevant to the game. A child may not understand “urban infrastructure,” but they can understand:
+
+- The bus takes people to school.
+- The bridge helps the farmer reach the village.
+- The river gives water to the animals.
+- If the road is blocked, someone cannot get home.
+
+Research comparing preschool children in Turkey and Germany found that young children can engage with systems, but struggle with complex relationships across time and space. Effective systems-thinking tools include connection circles, concept maps, causal loops, and simulation models, but these must be adapted to the child’s developmental level.
+
+The game should therefore progress gradually:
+
+```
+One action -> one visible reaction
+One action -> two connected reactions
+Several choices -> delayed and competing consequences
+```
+
+### Blue Mission
+
+Blue Mission is a cooperative game for children aged 4–8 using an illustrated world map to teach relationships between land, rivers, oceans, habitats, and species. Children move characters across the map and solve problems together.
+
+It is one of the strongest references for this project because it demonstrates that complex environmental relationships can be introduced through:
+
+- A colourful map
+- Characters
+- Cooperative movement
+- Simple missions
+- Storytelling
+- Connected habitats
+
+### Cthink.it
+
+Cthink.it is an early-years board game built around abstraction, sequencing, decomposition, pattern recognition, and problem-solving. Its story involves returning a lost toy to a child through a series of activities.
+
+The lesson is that children can practise systems and computational thinking through a story. They do not need to see technical terms such as “algorithm” or “systems model.”
+
+### Hexacago Health Academy
+
+The original Hexacago Health Academy research remains very close to the educational philosophy for this project. It combines game play, game design, systems thinking, storytelling, collaboration, and reflection.
+
+However, its participants were teenagers rather than toddlers. We should borrow its structure, not its complexity:
+
+```
+Explore a problem
+Play with a model
+Discuss what changed
+Create or modify a game
+Playtest it
+Reflect on the result
+```
+
+For preschoolers, every step must be visual, physical, short, and narrated.
+
+### City Simulation and Systems
+
+Prognosis teaches systems thinking through a fictional city where health is affected by housing, transport, education, pollution, and healthcare. It is an excellent model of interconnected systems, but it was designed for high-school students.
+
+The toddler version would use concrete relationships:
+
+- The farm needs water.
+- The animals need food.
+- The village needs a bridge.
+- The trees help the river.
+- The child can see what changes.
+
+No statistics, dashboards, budgets, or abstract indicators should appear at the beginning.
+
+### Cooperative Systems Games
+
+UCL’s Systemisers games use cooperative roles and real-world systems such as healthcare and transport. They target children around 11 and older, so they are not direct models for our youngest audience.
+
+Their useful feature is role-based cooperation: different players understand different parts of the same system. For younger children, roles can be simplified into characters:
+
+- The farmer needs water.
+- The animal needs shelter.
+- The builder repairs the bridge.
+- The child decides who to help first.
+
+### Environmental Map Games
+
+ECO-MAP uses a world map where players make ecological decisions and leave positive or negative environmental footprints. It is aimed at older students, but the idea of the map visually remembering choices is highly useful.
+
+For this project:
+
+- Trees appear after planting.
+- The river becomes clearer after cleaning it.
+- Animals return when habitats are restored.
+- Paths open after bridges are repaired.
+- The map becomes brighter as the child helps the valley.
+
+### Co-Creation and Creative Play
+
+Research on children co-creating games recommends sandbox-like exploration, avoiding constant assessment, allowing repeated experimentation, and giving children creative materials rather than predetermined answers.
+
+The game should feel like:
+
+- A digital toy
+- A miniature world
+- A place where objects react
+- A world that can be rearranged
+- A safe space to try again
+
+## Research Implications for Age Tiers
+
+### Ages 2–3: Responsive World
+
+The child does not need to understand a system yet.
+
+They should be able to:
+
+- Tap animals.
+- Make rain fall.
+- Turn lights on.
+- Grow plants.
+- Move characters.
+- Hear sounds.
+- Discover hidden animations.
+
+The educational goal is awareness and curiosity.
+
+### Ages 3–4: Simple Relationships
+
+The child begins to understand direct connections:
+
+- The animal is thirsty, so bring water.
+- The farmer needs a tool, so find the tool.
+- The bridge is broken, so bring the builder.
+- The seed needs rain, so make it rain.
+
+The educational goal is basic cause and effect.
+
+### Ages 4–5: Connected Actions
+
+The child begins to understand two- or three-step relationships:
+
+- Repair the pipe.
+- Fill the pond.
+- Help the animals return.
+- Plant trees near the river.
+
+The educational goal is sequencing and connected problem-solving.
+
+### Ages 5–6: Simple Systems
+
+The child can begin to make choices:
+
+- Give water to the farm or the animals.
+- Build a bridge or repair the road.
+- Plant trees near the village or near the river.
+- Help one character first and see how that affects another.
+
+The educational goal is perspective-taking and understanding trade-offs.
+
+### Ages 6+: Guided Creation
+
+The child can begin creating:
+
+- A character
+- A location
+- A problem
+- A sequence of actions
+- A simple consequence
+
+The educational goal is design, explanation, collaboration, and creative systems thinking.
+
+## Core Research Conclusion
+
+Young children can understand systems, but only when the systems are concrete, visual, familiar, emotionally meaningful, and built up gradually.
+
+The game should not be a toddler version of a complex simulation. It should be a living world that gradually reveals deeper relationships as the child grows.
+
+The strongest distinctive concept is:
+
+> A preschool digital play-world where every location, character, object, and action is connected, but the connections are revealed gradually through play rather than explained through lessons.
+
+The design progression should be:
+
+1. Start with a responsive toy.
+2. Introduce characters who need help.
+3. Add simple relationships.
+4. Add connected missions.
+5. Add choices and consequences.
+6. Eventually let children create their own small worlds and missions.
+
+This is more appropriate for toddlers and preschoolers than beginning with quizzes, statistics, or formal systems diagrams.
+
+## Research References
+
+- [Teaching Systems Thinking Through Game Design Curricula - Hexacago Health Academy](https://www.museumofplay.org/app/uploads/2025/07/AJP-17-2-Article-4-Game-Design-Curricula.pdf)
+- [Game-Based Health Education: The Case of Hexacago Health Academy](https://pmc.ncbi.nlm.nih.gov/articles/PMC8205025/)
+- [Maker-Centered Learning Playbook for Early Childhood Education](https://pz.harvard.edu/sites/default/files/AbD_Playbook.pdf)
+- [Connecting Game Design with Problem Posing Skills in Early Childhood](https://eric.ed.gov/?id=EJ1206936)
+- [Systems Thinking Skills of Preschool Children in Early Childhood Education Contexts](https://www.mdpi.com/2071-1050/11/5/1478)
+- [Blue Mission - TeachBlue Educational Board Game](https://teachblue.eu/blue-mission-teachblue-educational-board-game/)
+- [Cthink.it: A Board Game for Computational Thinking in Early Years](https://papers.academic-conferences.org/index.php/ecgbl/article/view/2836)
+- [UCL Systemisers Games](https://www.ucl.ac.uk/mathematical-physical-sciences/public-engagement/engineering-systemisers/learning-resources/systemisers-games)
+- [Prognosis: A Game Teaching Public Health Through City Simulation](https://sbir.org/awards/hhs-1R41OD023694-01-1)
