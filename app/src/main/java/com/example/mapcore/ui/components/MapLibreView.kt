@@ -1,5 +1,6 @@
 package com.example.mapcore.ui.components
 
+import android.graphics.Color
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.remember
@@ -103,9 +104,9 @@ fun MapLibreView(
                 circleColor(
                   match(
                     get("layer"),
-                    literal(MapLayer.NATURE.name), color("#10B981"),
-                    literal(MapLayer.QUESTS.name), color("#F59E0B"),
-                    color("#3B82F6")
+                    literal(MapLayer.NATURE.name), color(Color.parseColor("#10B981")),
+                    literal(MapLayer.QUESTS.name), color(Color.parseColor("#F59E0B")),
+                    color(Color.parseColor("#3B82F6"))
                   )
                 ),
                 circleRadius(7f),
